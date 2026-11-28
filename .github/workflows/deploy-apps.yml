@@ -94,8 +94,6 @@ jobs:
             --namespace portfolio-website \
             --create-namespace \
             --set image.tag=${{ steps.image-tag.outputs.tag }} \
-            --set imagePullSecret.username=lukaswoellhaf \
-            --set imagePullSecret.password=${{ secrets.GHCR_TOKEN }} \
             --wait \
             --timeout 5m
           echo "Portfolio website deployed" >> $GITHUB_STEP_SUMMARY

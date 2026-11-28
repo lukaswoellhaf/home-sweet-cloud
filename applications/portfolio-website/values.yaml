@@ -7,13 +7,12 @@ image:
   # Will be overwritten with the actual commit SHA
   tag: "main-abc1234"
 
-# Image pull secret configuration (values will be passed from workflow)
 imagePullSecret:
-  create: true
+  create: false
   name: ghcr-credentials
   registry: ghcr.io
-  username: ""  # Set via --set in workflow
-  password: ""  # Set via --set in workflow
+  username: ""
+  password: ""
 
 namespace:
   name: portfolio-website
